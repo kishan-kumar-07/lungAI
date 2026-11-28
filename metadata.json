@@ -1,0 +1,6 @@
+{
+  "name": "LungAI – Intelligent Lung Lesion Analysis",
+  "description": "AI-Based Lung Lesion Segmentation and Classification Using Deep Learning for chest CT scan analysis, Grad-CAM explainability, and clinical education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
